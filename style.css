@@ -79,46 +79,37 @@ ul li a:hover {
   position:relative;
   cursor: pointer;
 }
+#toggle{ display:none; }
 
-.more {
-  cursor: pointer;
-  background-color: #15101d;
-  color: white;
-  font-size:22px;
-  padding:4px 12px; 
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:12px;
+.more{
+    cursor:pointer; 
+    color:#f5eff9; 
+    font-size:22px;
+    padding:4px 12px; 
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:12px;
+    background:#1f1829;
 }
-
-.more-menu {
-  display: none;
-  position: absolute;
-  text-align: center;
-  right:0; top:52px; width:180px;
-  flex-direction:column; 
-  gap:2px; padding:8px;
-  border:1px solid rgba(255,255,255,.12); 
-  border-radius:16px;
-  background-color: #15101d;
-  list-style: none;
-  width: 140px;
+.more-menu{
+    display:none; 
+    position:absolute; 
+    right:0; top:52px; 
+    width:180px;
+    flex-direction:column; 
+    gap:2px; padding:8px;
+    background:#1f1829;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:16px;
 }
-
-.more-menu li a {
-  display: block;
-  padding: 10px 14px; 
-  border-radius:10px;
-  color: white;
-  text-decoration: none;
+.more-menu a{ 
+    display:block; 
+    padding:10px 14px; 
+    border-radius:10px; 
+    text-decoration:none; 
+    color:#f5eff9; 
 }
-
-.more-menu li a:hover {
-  background-color: #0a2247;
-}
-
-.more:hover .more-menu {
-  display: block;
-}
+.more-menu a:hover{ background:#2a2037; }
+#toggle:checked ~ .more-menu{ display:flex; }
 
 #intro{ padding:0 0 40px; }
 
